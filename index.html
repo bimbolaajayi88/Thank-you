@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Thank You Message</title>
+<meta name="description" content="A thank you message from the Family of Late Deacon C.S. Ajayi">
+<meta property="og:title" content="A Thank You Message">
+<meta property="og:description" content="From the Family of Late Deacon C.S. Ajayi, with love and gratitude">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+:root{--bg:#E8E2D6;--ink:#2B2B30;--paper:#FBF8F1;--navy:#1E2A44;--gold:#9A7B3C;--brown:#6E5524;--seal:#6E1E2A;--text:#1F1F24}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'EB Garamond',Georgia,serif;overflow-x:clip;min-height:100vh}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.stage{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:40px 16px;text-align:center;transition:opacity .6s ease}
+.from{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,4vw,30px);font-weight:500;line-height:1.2;max-width:520px;text-wrap:balance;margin:0}
+.from small{display:block;font-family:'EB Garamond',serif;font-style:italic;font-size:16px;opacity:.75;margin-top:8px}
+.env{position:relative;width:min(88vw,520px);aspect-ratio:1.55;perspective:1200px;margin-top:40px}
+.env .back{position:absolute;inset:0;background:#EFE7D6;border-radius:6px;box-shadow:0 24px 50px -20px rgba(0,0,0,.45),0 2px 0 rgba(255,255,255,.4) inset}
+.env .card{position:absolute;left:6%;right:6%;top:8%;bottom:8%;background:var(--paper);border:1px solid #D9CBA8;border-radius:3px;display:flex;flex-direction:column;align-items:center;padding-top:9%;gap:6px;transition:transform 1s cubic-bezier(.3,.7,.2,1) .55s;z-index:1}
+.env .card i{display:block;height:2px;background:#E6DCC4;width:60%}
+.env .card i:first-child{width:36%;background:var(--gold);height:1px;margin-bottom:6px}
+.env .front{position:absolute;inset:0;z-index:2;border-radius:6px;overflow:hidden;pointer-events:none}
+.env .front::before{content:"";position:absolute;inset:0;background:#F6EFE0;clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%)}
+.env .front::after{content:"";position:absolute;inset:0;background:#EFE6D3;clip-path:polygon(0 100%,50% 50%,100% 100%)}
+.env .flap{position:absolute;left:0;right:0;top:0;height:60%;z-index:3;transform-origin:top center;transition:transform .7s ease,z-index 0s .35s}
+.env .flap::before{content:"";position:absolute;inset:0;background:#F3EBDA;clip-path:polygon(0 0,100% 0,50% 100%);filter:drop-shadow(0 3px 2px rgba(0,0,0,.08))}
+.env .edge{position:absolute;inset:7px;border:1px solid var(--gold);border-radius:4px;z-index:4;pointer-events:none;opacity:.55}
+.seal{position:absolute;left:50%;top:60%;width:clamp(58px,13vw,78px);aspect-ratio:1;transform:translate(-50%,-50%);z-index:5;border-radius:50%;background:radial-gradient(circle at 35% 30%,#93394A,var(--seal) 60%,#4D121C);box-shadow:0 4px 10px rgba(0,0,0,.35),inset 0 0 0 4px rgba(0,0,0,.12);display:grid;place-items:center;color:#F1D9A8;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(26px,6vw,36px);transition:opacity .4s ease,transform .4s ease}
+.seal span{border:1px solid rgba(241,217,168,.55);border-radius:50%;width:74%;aspect-ratio:1;display:grid;place-items:center}
+.open-btn{background:var(--navy);color:#F7F2E6;border:0;border-radius:999px;padding:13px 30px;min-height:48px;font-size:17px;letter-spacing:.02em;box-shadow:0 8px 20px -10px rgba(0,0,0,.6)}
+.open-btn:hover{background:#2A3A5E}
+body.opening .flap{transform:rotateX(180deg);z-index:0}
+body.opening .seal{opacity:0;transform:translate(-50%,-50%) scale(.7)}
+body.opening .env .card{transform:translateY(-55%)}
+body.opened .stage{display:none}
+.letter{display:none;padding:clamp(20px,5vw,56px) 12px 64px}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+body.opened .letter{display:block;animation:rise .8s ease both}
+.sheet{max-width:760px;margin:0 auto;background:var(--paper);color:var(--text);padding:clamp(10px,2.4vw,22px);box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.b1{border:1.5px solid var(--gold);padding:5px}
+.b2{border:1px solid var(--gold);padding:clamp(28px,6vw,56px) clamp(20px,6vw,60px) clamp(28px,5vw,48px)}
+.head{text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}
+.kick{font-family:'Cormorant Garamond',serif;font-size:14px;letter-spacing:.26em;text-transform:uppercase;color:var(--brown);font-weight:600}
+h1{margin:4px 0 0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,7vw,48px);line-height:1.05;color:var(--navy);text-wrap:balance}
+.orn{display:flex;align-items:center;gap:12px;margin-top:8px}
+.orn b{width:clamp(50px,14vw,90px);height:1px;background:var(--gold)}
+.memory{font-style:italic;color:#4A4A52;font-size:16.5px;text-wrap:balance}
+.body{margin-top:34px;display:flex;flex-direction:column;gap:18px;font-size:clamp(17px,2.2vw,18px);line-height:1.7}
+.body p{margin:0;text-wrap:pretty}
+.greet{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:var(--navy)}
+.yor{font-style:italic}
+.sign{margin-top:36px;border-top:1px solid #D9CBA8;padding-top:18px}
+.sign em{color:#333;font-size:17px}
+.sign div{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,4vw,27px);font-weight:600;color:var(--navy);line-height:1.2;margin-top:10px}
+.again{display:block;margin:28px auto 0;background:none;border:1px solid currentColor;color:var(--ink);border-radius:999px;padding:10px 24px;min-height:44px;font-size:16px;opacity:.8}
+.again:hover{opacity:1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<section class="stage" id="stage">
+<p class="from">A message from the Family of Late Deacon C.S. Ajayi<small>For you, with love and gratitude</small></p>
+<div class="env" aria-hidden="true">
+<div class="back"></div>
+<div class="card"><i></i><i></i><i></i><i></i></div>
+<div class="front"></div>
+<div class="flap"></div>
+<div class="edge"></div>
+<div class="seal"><span>A</span></div>
+</div>
+<button class="open-btn" id="open" type="button">Open the letter</button>
+</section>
+
+<main class="letter" id="letter" aria-live="polite">
+<article class="sheet"><div class="b1"><div class="b2">
+<header class="head">
+<div class="kick">C.S. Ajayi and Family</div>
+<h1>A Thank You Message</h1>
+<div class="orn" aria-hidden="true"><b></b><svg width="14" height="14" viewBox="0 0 14 14"><rect x="3" y="3" width="8" height="8" transform="rotate(45 7 7)" fill="none" stroke="#9A7B3C" stroke-width="1.2"/></svg><b></b></div>
+<div class="memory">In Loving Memory of our Late Father, Deacon C.S. Ajayi</div>
+</header>
+
+<div class="body">
+<p class="greet">Dearly Beloved,</p>
+<p>We want to say a big thank you from the bottom of our hearts.</p>
+<p>When our father was called home to glory, our hearts were heavy and the days felt long. In that season, you came to us. Some of you came in person, some called, some sent messages, and many of you held us up in prayer. Some gave generously towards his burial, and others gave their time, their strength and their presence on the day. Every act of love, big or small, reached us and comforted us.</p>
+<p>Daddy was a man who loved people. He never forgot to care for those around him. In the way you stood with us, we saw the same love he spent his life giving. It is a comfort to know that the seeds he sowed in so many lives have come back to bless his family.</p>
+<p>Because of you, we were able to lay him to rest with dignity and honour, and to celebrate a life that was truly well lived. You turned a time of sorrow into a time of thanksgiving, and we will carry the memory of your kindness with us always.</p>
+<p>We pray that the Lord who sees in secret will reward you openly. May He fill your home with peace and joy, may you never know sorrow, and may the same love you have shown us find its way back to you and your loved ones in abundance, in Jesus&rsquo; name.</p>
+<p class="yor">E se pupo, Nagode, Daalu. Thank you, and God bless you.</p>
+</div>
+
+<footer class="sign">
+<em>With love and gratitude,</em>
+<div>The Family of Late Deacon C.S. Ajayi</div>
+</footer>
+</div></div></article>
+<button class="again" id="again" type="button">Close the letter</button>
+</main>
+
+<script>
+{
+  const b = document.body;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const show = () => {
+    b.classList.add('opened');
+    try { history.replaceState(null, '', '#letter'); } catch (e) {}
+    window.scrollTo(0, 0);
+  };
+  const open = () => {
+    if (b.classList.contains('opening')) return;
+    b.classList.add('opening');
+    setTimeout(show, reduce ? 0 : 1900);
+  };
+  const close = () => {
+    b.classList.remove('opening', 'opened');
+    try { history.replaceState(null, '', location.pathname); } catch (e) {}
+    window.scrollTo(0, 0);
+  };
+  document.getElementById('open').addEventListener('click', open);
+  document.querySelector('.env').addEventListener('click', open);
+  document.getElementById('again').addEventListener('click', close);
+  if (location.hash === '#letter') { b.classList.add('opening'); show(); }
+}
+</script>
+</body>
+</html>
